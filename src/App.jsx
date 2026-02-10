@@ -85,11 +85,11 @@ export default function App() {
   return (
     <div className="page">
       <div className="card">
-        <h1 className="title">TodoMatic</h1>
+        <h1 className="title">To Do .✦ ݁˖⋅</h1>
 
         <form onSubmit={addTask} className="form">
           <label className="label" htmlFor="new-todo">
-            What needs to be done?
+           Enter tasks below!
           </label>
           <input
             id="new-todo"
