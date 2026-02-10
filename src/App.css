@@ -1,0 +1,177 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+  background: #f3f3f3;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+  width: 520px;
+  max-width: 100%;
+  background: white;
+  border: 1px solid #ddd;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+  padding: 26px;
+}
+
+.title {
+  text-align: center;
+  margin: 8px 0 18px;
+  font-size: 34px;
+  font-weight: 700;
+  color: #333;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.label {
+  text-align: center;
+  color: #444;
+}
+
+.input {
+  height: 44px;
+  border: 1px solid #333;
+  padding: 8px 10px;
+  font-size: 16px;
+}
+
+.addBtn {
+  height: 40px;
+  background: #000;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.addBtn:hover {
+  filter: brightness(1.05);
+}
+
+.filters {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.filterBtn {
+  height: 32px;
+  background: #fff;
+  border: 1px solid #bdbdbd;
+  cursor: pointer;
+}
+
+.filterBtn.active {
+  outline: 2px solid #000;
+  border-color: #000;
+}
+
+.remaining {
+  margin: 16px 0 10px;
+  font-size: 22px;
+  color: #333;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  padding: 12px 0;
+  border-top: 1px solid #e6e6e6;
+}
+
+.itemTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkWrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  user-select: none;
+}
+
+.checkWrap input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+}
+
+.taskText {
+  font-size: 16px;
+  color: #333;
+}
+
+.taskText.done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.actions {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.editBtn {
+  height: 32px;
+  background: #fff;
+  border: 1px solid #bdbdbd;
+  cursor: pointer;
+}
+
+.deleteBtn {
+  height: 32px;
+  background: #cf3a3a;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.editForm {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+}
+
+.editInput {
+  height: 32px;
+  border: 1px solid #333;
+  padding: 6px 8px;
+}
+
+.saveBtn {
+  height: 32px;
+  background: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  padding: 0 12px;
+}
+
+.cancelBtn {
+  height: 32px;
+  background: #fff;
+  border: 1px solid #bdbdbd;
+  cursor: pointer;
+  padding: 0 12px;
+}
+
+.empty {
+  margin-top: 14px;
+  color: #666;
+  text-align: center;
+}
